@@ -1,8 +1,8 @@
 # FTX Aisahshou
 
-给外贸中文口播做轻编辑。先找哪里念起来不顺，再确定哪些地方能改，最后把话顺一遍。保留已经定下的开头、观点、段落顺序和原稿数据。
+给外贸中文口播做轻修、审读或整篇重构。按用户要求决定改动范围，保留已定开头、作者观点和业务条件。
 
-整个技能只有一个 [SKILL.md](skills/ftx-aisahshou/SKILL.md)，在支持本地 Agent Skills 的客户端里调用即可。
+技能入口是 [SKILL.md](skills/ftx-aisahshou/SKILL.md)，另有一份[第 8 篇完整重构示例](skills/ftx-aisahshou/references/ftx-reconstruction-example.md)。安装时复制整个技能文件夹。
 
 ## 安装
 
@@ -23,11 +23,11 @@
 
 在客户端的技能列表里选 `ftx-aisahshou`，贴上要改的稿子。也可以直接说「用 ftx-aisahshou 把下面这条外贸口播顺一下，保留我定好的开头」。
 
-如果只想听意见，说「只找具体问题，先别改」。
+如果只想听意见，说「只找具体问题，先别改」。需要从母稿重新讲一遍时，可以说「按原意重构整篇，开头保持原样」。
 
 ## 更新和通知
 
-- **更新已安装的技能**　从 **Releases** 下载新版，用其中的 `SKILL.md` 替换本机同名文件。打开一个新对话，从技能列表重新选它。
+- **更新已安装的技能**　从 **Releases** 下载新版，或取主分支上的 `skills/ftx-aisahshou`。用完整的 `ftx-aisahshou` 文件夹更新本机对应目录，保留其中的示例文件。打开一个新对话，从技能列表重新选它。
 - **订阅新版通知**　在仓库右上角点 **Watch → Custom → Releases**，再保存。仓库发布新版时，GitHub 会按你的通知设置提醒。
 - **参与改进**　可以开 Issue 说明哪段稿子改得不合适，也可以给 `skills/ftx-aisahshou/SKILL.md` 提交 Pull Request。举例时请先去掉客户和订单信息。
 
